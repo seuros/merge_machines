@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/seuros/merge_machines/compare/merge-machines-v0.5.0...merge-machines-v0.5.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([04ac453](https://github.com/seuros/merge_machines/commit/04ac453e0d5773333b8d674f3524b76eb7e21b7b))
+
 ## [0.5.0](https://github.com/seuros/merge_machines/compare/merge-machines-v0.4.0...merge-machines-v0.5.0) (2026-11-16)
 
 
